@@ -88,7 +88,7 @@ const ShopCarousel: React.FC<ShopCarouselProps> = ({
           <span className="text-stone-400">new</span> Shop()
         </h2>
         <p className="text-stone-500 text-sm font-mono">
-          /* 馬年大發, 馬上開運 */
+          /* 金羊報喜, Running 咩～ */
         </p>
       </div>
 

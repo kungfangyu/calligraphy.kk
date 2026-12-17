@@ -36,8 +36,8 @@ const OrderForm: React.FC<OrderFormProps> = ({ cart, onUpdateQuantity, onRemoveI
   // Calculate discount for 'discount01' (Custom Couplet)
   // Logic: Original 60, but if quantity >= 3, price becomes 50.
   // So discount is (60 - 50) * quantity = 10 * quantity
-  const discountItem = cart.find(item => item.id === 'discount01');
-  const discount = (discountItem && discountItem.quantity >= 3) ? (10 * discountItem.quantity) : 0;
+  const discountItem = cart.find(item => item.id === 'discount01' || item.id === 'discount02' || item.id === 'discount03');
+  const discount = (discountItem && discountItem.quantity >= 5) ? (10 * discountItem.quantity) : 0;
 
   const shippingFee = 60;
   const totalAmount = subtotal + shippingFee - discount;
@@ -372,7 +372,7 @@ const OrderForm: React.FC<OrderFormProps> = ({ cart, onUpdateQuantity, onRemoveI
                 </div>
                 {discount > 0 && (
                   <div className="flex justify-between items-center text-terminal-green text-sm">
-                    <span>折扣 Discount (3張以上優惠)</span>
+                    <span>折扣 Discount (5張以上優惠)</span>
                     <span className="font-mono">- NT$ {discount}</span>
                   </div>
                 )}

@@ -23,6 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 
+google-apps-script/test/preview.html
+
 # .env files
 .env
 .env.local

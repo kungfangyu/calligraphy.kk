@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:email": "node google-apps-script/test/localTest.mjs"
   },
   "dependencies": {
     "embla-carousel-auto-scroll": "^8.6.0",

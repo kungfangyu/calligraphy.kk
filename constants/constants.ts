@@ -81,7 +81,35 @@ export const PRODUCTS: Product[] = [
     category: 'couplet',
     dimensions: '多尺寸組合'
   },
-   {
+
+  {
+    id: 'c14',
+    title: '四言春聯(1張)',
+    description: '內容可客製',
+    price: 100,
+    imageUrl: '../../sheep/four_1.jpg',
+    category: 'couplet',
+    dimensions: '17x68cm'
+  },
+  {
+    id: 'c16',
+    title: '日富一日',
+    description: '日富一日,年富一年',
+    price: 100,
+    imageUrl: '../../sheep/rich.jpg',
+    category: 'couplet',
+    dimensions: '17x68cm'
+  },
+  {
+    id: 'c15',
+    title: '羊年紅包組(2個)',
+    description: '內容可客製',
+    price: 80,
+    imageUrl: '../../sheep/red_1.jpg',
+    category: 'couplet',
+    dimensions: '17x17cm'
+  },
+  {
     id: 'c6',
     title: '羊你羊我紅包組(2個）',
     description: '看是你羊我還是我羊你',
@@ -90,7 +118,6 @@ export const PRODUCTS: Product[] = [
     category: 'couplet',
     dimensions: '多尺寸組合'
   },
-
   {
     id: 'c7',
     title: '七字對聯組(黑墨）',
@@ -136,6 +163,16 @@ export const PRODUCTS: Product[] = [
     category: 'couplet',
     dimensions: '17x17cm'
   },
+  {
+    id: 'c13',
+    title: '組合大滿貫組',
+    description: '13張組合字',
+    price: 650,
+    imageUrl: '../../sheep/all_set.jpg',
+    category: 'couplet',
+    dimensions: '17x17cm'
+  },
+
     {
     id: 'discount01',
     title: '客製組合字斗方',
